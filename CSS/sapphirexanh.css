@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f9fd;
+    color: #526477;
+    line-height: 1.7;
+}
+
+/* Dau trang */
+header {
+    background: #e8f6fb;
+    color: #378fc4;
+    text-align: center;
+    padding: 22px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* Thanh dieu huong */
+nav {
+    background: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px 12px;
+    color: #378fc4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #68bca0;
+}
+
+/* Khung san pham */
+.product-detail {
+    width: 90%;
+    max-width: 1250px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+/* Hinh anh */
+.product-image {
+    background: linear-gradient(#eaf8fd, #ffffff);
+    padding: 40px 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px #dce8ef;
+    text-align: center;
+}
+
+.product-image img {
+    width: 100%;
+    height: 460px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.product-image img:hover {
+    transform: scale(1.04);
+}
+
+.product-image p {
+    margin-top: 10px;
+    color: #8a9eaa;
+    font-size: 14px;
+}
+
+/* Thong tin san pham */
+.product-heading {
+    margin-bottom: 20px;
+}
+
+.breadcrumb {
+    margin-bottom: 15px;
+    color: #8999a6;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #378fc4;
+    text-decoration: none;
+}
+
+.subtitle {
+    display: inline-block;
+    padding: 5px 15px;
+    margin-bottom: 15px;
+    background: #e5f5ec;
+    color: #399a79;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.product-heading h1 {
+    color: #378fc4;
+    font-size: 38px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+/* Gia san pham */
+.product-price {
+    color: #e89a2c;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Mo ta ngan */
+.product-info {
+    margin-bottom: 20px;
+}
+
+.product-info p {
+    margin-bottom: 10px;
+}
+
+/* Hop thong tin */
+.product-specs {
+    background: #edf8fd;
+    border-left: 4px solid #70c4ed;
+    border-radius: 10px;
+    padding: 20px 25px;
+    margin: 20px 0 30px;
+}
+
+.product-specs p {
+    margin-bottom: 8px;
+}
+
+.product-specs strong {
+    color: #526477;
+}
+
+/* Nut bam */
+.product-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.buy-button,
+.contact-button {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.buy-button {
+    background: #70bfe5;
+    color: white;
+}
+
+.buy-button:hover {
+    background: #378fc4;
+    transform: translateY(-2px);
+}
+
+.contact-button {
+    background: #9ca9ad;
+    color: white;
+}
+
+.contact-button:hover {
+    background: #788b91;
+    transform: translateY(-2px);
+}
+
+/* Noi dung chi tiet */
+.product-description,
+.product-note,
+.product-contact {
+    width: 90%;
+    max-width: 1250px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+}
+
+.product-description h2,
+.product-note h2,
+.product-contact h2 {
+    color: #378fc4;
+    margin-bottom: 15px;
+}
+
+.product-description p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.product-description ul {
+    padding-left: 25px;
+}
+
+.product-description li {
+    margin-bottom: 8px;
+}
+
+/* Luu y */
+.product-note {
+    background: #edf8f2;
+    border-left: 5px solid #83cba9;
+}
+
+.product-note h2 {
+    color: #439879;
+}
+
+/* Lien he */
+.product-contact {
+    text-align: center;
+    background: #eaf6fb;
+}
+
+.product-contact p {
+    margin-bottom: 12px;
+}
+
+/* Chan trang */
+footer {
+    background: #e8f6fb;
+    color: #378fc4;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+/* May tinh bang va dien thoai */
+@media (max-width: 850px) {
+    .product-detail {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .product-image img {
+        height: 350px;
+    }
+
+    .product-heading h1 {
+        font-size: 32px;
+    }
+
+    .product-price {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 500px) {
+    .product-detail {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .product-image {
+        padding: 20px;
+    }
+
+    .product-image img {
+        height: 260px;
+    }
+
+    .product-heading h1 {
+        font-size: 27px;
+    }
+
+    .product-buttons {
+        flex-direction: column;
+    }
+
+    .buy-button,
+    .contact-button {
+        width: 100%;
+    }
+
+    .product-description,
+    .product-note,
+    .product-contact {
+        width: 92%;
+        padding: 18px;
+    }
+}

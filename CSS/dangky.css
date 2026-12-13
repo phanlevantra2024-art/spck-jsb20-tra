@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5faff;
+    color: #444444;
+}
+
+/* PHAN DAU TRANG */
+header {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #d5eaf5;
+}
+
+.logo {
+    color: #397da0;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin: 5px;
+}
+
+.tagline {
+    color: #7296a7;
+    font-size: 14px;
+}
+
+/* THANH MENU */
+nav {
+    background-color: #e4f3fa;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #315e75;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #c6e6f4;
+    border-radius: 5px;
+}
+
+/* NOI DUNG */
+main {
+    width: 90%;
+    margin: 25px auto;
+    min-height: 400px;
+}
+
+h1, h2 {
+    color: #397da0;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* NUT BAM */
+.button {
+    display: inline-block;
+    background-color: #397da0;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #285c77;
+}
+
+/* CAC THE SAN PHAM */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product {
+    width: 220px;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #dceaf0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product:hover {
+    border-color: #8ec9df;
+}
+
+.product img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.price {
+    color: #438b70;
+    font-weight: bold;
+}
+
+/* FORM */
+form {
+    background-color: white;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 1px solid #dceaf0;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #cbdfe8;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 120px;
+}
+
+/* CHAN TRANG */
+footer {
+    background-color: #e4f3fa;
+    color: #456b7c;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* MAN HINH NHO */
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+
+    .product {
+        width: 85%;
+    }
+}

@@ -1,0 +1,278 @@
+body {
+    background-color: #f5faff;
+    color: #444444;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* 2. TIEU DE TRANG */
+.category-header {
+    text-align: center;
+    padding: 30px 15px;
+    background-color: #e4f3fa;
+    border-radius: 12px;
+    border: 1px solid #d5eaf5;
+}
+
+.category-header h1 {
+    color: #246b8e;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.category-header p {
+    color: #607d8b;
+    line-height: 1.8;
+}
+
+/* 3. MO TA DANH MUC */
+.category-description {
+    text-align: center;
+    max-width: 750px;
+    margin: 20px auto 30px;
+    color: #687f89;
+    line-height: 1.8;
+}
+
+/* 4. THANH TIM KIEM */
+.search-box {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.search-box input {
+    width: 60%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid #cbdfe8;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 15px;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #397da0;
+}
+
+/* 5. CAC NHOM DA QUY */
+.category-section {
+    margin-top: 35px;
+}
+
+.category-section h2 {
+    color: #397da0;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.category-section > p {
+    text-align: center;
+    color: #78909c;
+    margin-bottom: 25px;
+}
+
+/* 6. BO CUC CAC THE */
+.category-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin: 25px 0;
+}
+
+/* 7. THE DANH MUC */
+.category-item {
+    width: 220px;
+    padding: 18px;
+    background-color: #ffffff;
+    border: 1px solid #dceaf0;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.category-item:hover {
+    border-color: #8ec9df;
+    background-color: #fcfeff;
+}
+
+.category-item img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* 8. TEN DANH MUC */
+.category-item h3 {
+    color: #246b8e;
+    font-size: 19px;
+    margin: 15px 0 10px;
+}
+
+.category-item p {
+    color: #718792;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* 9. NUT XEM CHI TIET */
+.category-item a {
+    display: inline-block;
+    background-color: #397da0;
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.category-item a:hover {
+    background-color: #285c77;
+}
+
+/* 10. DANH SACH SAN PHAM */
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product-card {
+    width: 220px;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #dceaf0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.product-card h3 {
+    color: #397da0;
+    font-size: 18px;
+}
+
+.product-card p {
+    color: #718792;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.product-card .price {
+    color: #438b70;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* 11. NUT XEM TAT CA */
+.view-all {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.view-all a {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #438b70;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.view-all a:hover {
+    background-color: #326d57;
+}
+
+/* 12. HOP THONG TIN */
+.category-note {
+    background-color: #edf7fb;
+    border-left: 4px solid #438b70;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 6px;
+    line-height: 1.8;
+}
+
+.category-note h3 {
+    color: #438b70;
+}
+
+/* 13. DUONG KE */
+.category-section hr {
+    border: none;
+    border-top: 1px solid #dceaf0;
+    margin: 30px 0;
+}
+
+/* 14. CHAN TRANG */
+footer {
+    background-color: #e4f3fa;
+    color: #456b7c;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* 15. MAY TINH BANG */
+@media (max-width: 900px) {
+    main {
+        width: 94%;
+    }
+
+    .category-item,
+    .product-card {
+        width: 200px;
+    }
+
+    .category-header h1 {
+        font-size: 28px;
+    }
+}
+
+/* 16. DIEN THOAI */
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    .category-header {
+        padding: 25px 12px;
+    }
+
+    .category-header h1 {
+        font-size: 25px;
+    }
+
+    .search-box input {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .category-item,
+    .product-card {
+        width: 85%;
+    }
+
+    .category-item img,
+    .product-card img {
+        height: 190px;
+    }
+
+    .category-section h2 {
+        font-size: 22px;
+    }
+}

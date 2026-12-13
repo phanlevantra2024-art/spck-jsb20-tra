@@ -1,0 +1,141 @@
+body {
+    background-color: #f5faff;
+    font-family: Arial, sans-serif;
+    color: #444;
+}
+
+main {
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+/* 2. KHUNG DANG NHAP */
+.login-page {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #dceaf0;
+    border-radius: 12px;
+}
+
+/* 3. TIEU DE */
+.login-page h1 {
+    text-align: center;
+    color: #397da0;
+    font-size: 30px;
+}
+
+.login-page > p {
+    text-align: center;
+    color: #718792;
+    line-height: 1.7;
+}
+
+/* 4. NHAN FORM */
+.login-page label {
+    display: block;
+    color: #315e75;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+/* 5. O NHAP */
+.login-page input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #cbdfe8;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+/* 6. O NHAP DUOC CHON */
+.login-page input:focus {
+    outline: none;
+    border-color: #397da0;
+    background-color: #fcfeff;
+}
+
+/* 7. NUT DANG NHAP */
+.login-page .button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    margin-top: 25px;
+    padding: 13px;
+    background-color: #397da0;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.login-page .button:hover {
+    background-color: #285c77;
+}
+
+/* 8. CAC LIEN KET */
+.login-links {
+    text-align: center;
+    margin-top: 20px;
+    line-height: 2;
+}
+
+.login-links a {
+    color: #438b70;
+    text-decoration: none;
+}
+
+.login-links a:hover {
+    text-decoration: underline;
+}
+
+/* 9. GHI CHU */
+.login-note {
+    background-color: #edf7fb;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 6px;
+    color: #607d8b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* 10. CHAN TRANG */
+footer {
+    background-color: #e4f3fa;
+    color: #456b7c;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* 11. MAY TINH BANG */
+@media (max-width: 800px) {
+    main {
+        width: 94%;
+    }
+}
+
+/* 12. DIEN THOAI */
+@media (max-width: 600px) {
+    main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .login-page {
+        padding: 20px;
+    }
+
+    .login-page h1 {
+        font-size: 26px;
+    }
+
+    .login-page input {
+        font-size: 14px;
+    }
+}
